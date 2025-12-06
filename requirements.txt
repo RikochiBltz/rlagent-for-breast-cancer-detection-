@@ -1,0 +1,36 @@
+# PyTorch with CUDA 12.1
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2+cu121
+torchvision==0.17.2+cu121
+
+# Reinforcement Learning
+stable_baselines3==2.3.2
+gymnasium==0.29.1
+Shimmy==1.3.0
+
+# Medical Imaging
+pydicom==2.4.4
+monai==1.3.0
+opencv-python==4.9.0.80
+scikit-image==0.22.0
+pillow==10.3.0
+
+# Data Science
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.12.0
+scikit-learn==1.4.2
+matplotlib==3.7.3
+
+# Monitoring
+tensorboard==2.16.2
+tqdm==4.66.4
+
+# Image augmentation
+albumentations==1.4.3
+ImageIO==2.37.2
+
+# Utilities
+PyYAML==6.0.3
+cloudpickle==3.1.2
+

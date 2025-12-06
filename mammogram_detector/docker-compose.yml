@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  detector:
+    build: .
+    image: mammogram-detector:latest
+    container_name: mammogram-detector
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    volumes:
+      - /workspace/INbreast Release 1.0:/data:ro
+      - ./outputs:/outputs
+    ports:
+      - "8000:8000"
+    command: python server.py
+    restart: unless-stopped
+

@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset (too large for git)
+INbreast Release 1.0/
+*.dcm
+*.roi
+
+# Model checkpoints (keep only best models)
+outputs/logs/
+outputs/models/*/checkpoint_*.zip
+outputs/models/*/final_model.zip
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+server.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs (regeneratable)
+outputs/test_results/
+outputs/visualizations/
+test_result.png
+
